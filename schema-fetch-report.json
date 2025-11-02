@@ -1,0 +1,1994 @@
+{
+  "fetched_at": "2025-11-02T16:23:26.997Z",
+  "schemas": {
+    "public": {
+      "users": {
+        "exists": true,
+        "columns": [
+          {
+            "name": "id",
+            "type": "string",
+            "sample": "0ff6e132-1337-4b7a-a1c4-797eb117de8b"
+          },
+          {
+            "name": "email",
+            "type": "string",
+            "sample": "sample@gmail.com"
+          },
+          {
+            "name": "password",
+            "type": "string",
+            "sample": "$2a$10$/KGbSlc3iiPHfFzpEmfGle0NqAR/cirsonM4TMBlBYh"
+          },
+          {
+            "name": "full_name",
+            "type": "string",
+            "sample": "nash admin"
+          },
+          {
+            "name": "role",
+            "type": "string",
+            "sample": "admin"
+          },
+          {
+            "name": "is_active",
+            "type": "boolean",
+            "sample": "true"
+          },
+          {
+            "name": "created_at",
+            "type": "string",
+            "sample": "2025-10-27T01:34:14.83+00:00"
+          },
+          {
+            "name": "last_login",
+            "type": "string",
+            "sample": "2025-10-27T01:35:14.94+00:00"
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "sample": "active"
+          }
+        ],
+        "schema": "public"
+      },
+      "bookings": {
+        "exists": true,
+        "columns": [
+          {
+            "name": "id",
+            "type": "string",
+            "sample": "6309ffda-0507-4d5e-80f3-38e990ef4e26"
+          },
+          {
+            "name": "guest_name",
+            "type": "string",
+            "sample": "jerry"
+          },
+          {
+            "name": "guest_email",
+            "type": "string",
+            "sample": "jerry@gmail.com"
+          },
+          {
+            "name": "guest_phone",
+            "type": "string",
+            "sample": "09321654987"
+          },
+          {
+            "name": "room_type",
+            "type": "string",
+            "sample": "deluxe"
+          },
+          {
+            "name": "check_in",
+            "type": "string",
+            "sample": "2025-11-03"
+          },
+          {
+            "name": "check_out",
+            "type": "string",
+            "sample": "2025-11-04"
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "sample": "confirmed"
+          },
+          {
+            "name": "created_by",
+            "type": "string",
+            "sample": "8ee09f16-9f99-4032-88a0-df23e16cdac5"
+          },
+          {
+            "name": "created_at",
+            "type": "string",
+            "sample": "2025-10-30T20:13:11.003+00:00"
+          },
+          {
+            "name": "updated_at",
+            "type": "string",
+            "sample": "2025-10-30T20:16:04.965069+00:00"
+          },
+          {
+            "name": "guest_count",
+            "type": "number",
+            "sample": "1"
+          },
+          {
+            "name": "extra_guest_charge",
+            "type": "number",
+            "sample": "0"
+          },
+          {
+            "name": "adults",
+            "type": "number",
+            "sample": "0"
+          },
+          {
+            "name": "kids",
+            "type": "number",
+            "sample": "0"
+          },
+          {
+            "name": "visit_time",
+            "type": "object",
+            "sample": "NULL"
+          },
+          {
+            "name": "cottage",
+            "type": "object",
+            "sample": "NULL"
+          },
+          {
+            "name": "entrance_fee",
+            "type": "number",
+            "sample": "0"
+          },
+          {
+            "name": "cottage_fee",
+            "type": "number",
+            "sample": "0"
+          },
+          {
+            "name": "start_time",
+            "type": "object",
+            "sample": "NULL"
+          },
+          {
+            "name": "end_time",
+            "type": "object",
+            "sample": "NULL"
+          },
+          {
+            "name": "booking_time",
+            "type": "object",
+            "sample": "NULL"
+          },
+          {
+            "name": "payment_status",
+            "type": "string",
+            "sample": "unpaid"
+          },
+          {
+            "name": "payment_method",
+            "type": "object",
+            "sample": "NULL"
+          },
+          {
+            "name": "payment_transaction_id",
+            "type": "object",
+            "sample": "NULL"
+          },
+          {
+            "name": "payment_gateway",
+            "type": "object",
+            "sample": "NULL"
+          },
+          {
+            "name": "payment_date",
+            "type": "object",
+            "sample": "NULL"
+          },
+          {
+            "name": "payment_amount",
+            "type": "object",
+            "sample": "NULL"
+          }
+        ],
+        "schema": "public"
+      },
+      "packages": {
+        "exists": true,
+        "columns": [],
+        "schema": "public",
+        "empty": true
+      },
+      "booking_items": {
+        "exists": true,
+        "columns": [],
+        "schema": "public",
+        "empty": true
+      },
+      "rooms": {
+        "exists": true,
+        "columns": [
+          {
+            "name": "id",
+            "type": "string",
+            "sample": "e709fb80-4438-4772-a36b-35af047b1ef8"
+          },
+          {
+            "name": "room_number",
+            "type": "string",
+            "sample": "102"
+          },
+          {
+            "name": "room_type_id",
+            "type": "string",
+            "sample": "41a2dc01-c893-40e8-82c0-dd6eb0a3876a"
+          },
+          {
+            "name": "floor",
+            "type": "number",
+            "sample": "1"
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "sample": "available"
+          },
+          {
+            "name": "maintenance_notes",
+            "type": "object",
+            "sample": "NULL"
+          },
+          {
+            "name": "last_cleaned",
+            "type": "object",
+            "sample": "NULL"
+          },
+          {
+            "name": "created_at",
+            "type": "string",
+            "sample": "2025-10-26T04:54:38.729442+00:00"
+          },
+          {
+            "name": "updated_at",
+            "type": "string",
+            "sample": "2025-11-02T11:32:49.150914+00:00"
+          },
+          {
+            "name": "capacity",
+            "type": "object",
+            "sample": "NULL"
+          },
+          {
+            "name": "room_type",
+            "type": "string",
+            "sample": "Standard"
+          },
+          {
+            "name": "price",
+            "type": "object",
+            "sample": "NULL"
+          },
+          {
+            "name": "description",
+            "type": "object",
+            "sample": "NULL"
+          },
+          {
+            "name": "is_active",
+            "type": "boolean",
+            "sample": "true"
+          }
+        ],
+        "schema": "public"
+      },
+      "reservations_calendar": {
+        "exists": true,
+        "columns": [],
+        "schema": "public",
+        "empty": true
+      },
+      "admin_settings": {
+        "exists": true,
+        "columns": [],
+        "schema": "public",
+        "empty": true
+      },
+      "audit_logs": {
+        "exists": true,
+        "columns": [
+          {
+            "name": "id",
+            "type": "string",
+            "sample": "7c3001be-85d1-47e8-bb06-a8c03688cab7"
+          },
+          {
+            "name": "user_id",
+            "type": "object",
+            "sample": "NULL"
+          },
+          {
+            "name": "action",
+            "type": "string",
+            "sample": "booking_payment"
+          },
+          {
+            "name": "table_name",
+            "type": "string",
+            "sample": "bookings"
+          },
+          {
+            "name": "record_id",
+            "type": "string",
+            "sample": "855f972b-6c48-4697-886d-ea5e52b81f5c"
+          },
+          {
+            "name": "old_values",
+            "type": "object",
+            "sample": "NULL"
+          },
+          {
+            "name": "new_values",
+            "type": "object",
+            "sample": "[object Object]"
+          },
+          {
+            "name": "ip_address",
+            "type": "string",
+            "sample": "::1"
+          },
+          {
+            "name": "user_agent",
+            "type": "string",
+            "sample": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWeb"
+          },
+          {
+            "name": "created_at",
+            "type": "string",
+            "sample": "2025-10-31T14:03:08.687+00:00"
+          }
+        ],
+        "schema": "public"
+      },
+      "email_logs": {
+        "exists": true,
+        "columns": [
+          {
+            "name": "id",
+            "type": "string",
+            "sample": "e09aeac0-ef47-4047-8f0f-e3a7f11deec1"
+          },
+          {
+            "name": "recipient",
+            "type": "string",
+            "sample": "admin@gmail.com"
+          },
+          {
+            "name": "subject",
+            "type": "string",
+            "sample": "Password Reset OTP - Kina Resort"
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "sample": "sent"
+          },
+          {
+            "name": "error_message",
+            "type": "object",
+            "sample": "NULL"
+          },
+          {
+            "name": "sent_at",
+            "type": "string",
+            "sample": "2025-10-27T23:37:20.533+00:00"
+          }
+        ],
+        "schema": "public"
+      },
+      "password_reset_otps": {
+        "exists": true,
+        "columns": [
+          {
+            "name": "id",
+            "type": "string",
+            "sample": "ac25e0da-5a22-47f3-a918-90b97ba2a404"
+          },
+          {
+            "name": "email",
+            "type": "string",
+            "sample": "admin@gmail.com"
+          },
+          {
+            "name": "otp",
+            "type": "string",
+            "sample": "631575"
+          },
+          {
+            "name": "expires_at",
+            "type": "string",
+            "sample": "2025-10-27T23:52:17.024+00:00"
+          },
+          {
+            "name": "used",
+            "type": "boolean",
+            "sample": "false"
+          },
+          {
+            "name": "created_at",
+            "type": "string",
+            "sample": "2025-10-27T23:40:10.134281+00:00"
+          }
+        ],
+        "schema": "public"
+      },
+      "room_types": {
+        "exists": true,
+        "columns": [
+          {
+            "name": "id",
+            "type": "string",
+            "sample": "41a2dc01-c893-40e8-82c0-dd6eb0a3876a"
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "sample": "Standard Room"
+          },
+          {
+            "name": "description",
+            "type": "string",
+            "sample": "Comfortable room with basic amenities"
+          },
+          {
+            "name": "base_price",
+            "type": "number",
+            "sample": "120"
+          },
+          {
+            "name": "max_occupancy",
+            "type": "number",
+            "sample": "2"
+          },
+          {
+            "name": "amenities",
+            "type": "object",
+            "sample": "WiFi,TV,Air Conditioning,Mini Bar"
+          },
+          {
+            "name": "images",
+            "type": "object",
+            "sample": "NULL"
+          },
+          {
+            "name": "is_active",
+            "type": "boolean",
+            "sample": "true"
+          },
+          {
+            "name": "created_at",
+            "type": "string",
+            "sample": "2025-10-26T04:53:55.849073+00:00"
+          },
+          {
+            "name": "updated_at",
+            "type": "string",
+            "sample": "2025-10-26T04:53:55.849073+00:00"
+          }
+        ],
+        "schema": "public"
+      },
+      "payments": {
+        "exists": true,
+        "columns": [],
+        "schema": "public",
+        "empty": true
+      }
+    },
+    "kina": {
+      "users": {
+        "exists": true,
+        "columns": [
+          {
+            "name": "id",
+            "type": "string",
+            "sample": "0ff6e132-1337-4b7a-a1c4-797eb117de8b"
+          },
+          {
+            "name": "email",
+            "type": "string",
+            "sample": "sample@gmail.com"
+          },
+          {
+            "name": "password",
+            "type": "string",
+            "sample": "$2a$10$/KGbSlc3iiPHfFzpEmfGle0NqAR/cirsonM4TMBlBYh"
+          },
+          {
+            "name": "full_name",
+            "type": "string",
+            "sample": "nash admin"
+          },
+          {
+            "name": "role",
+            "type": "string",
+            "sample": "admin"
+          },
+          {
+            "name": "is_active",
+            "type": "boolean",
+            "sample": "true"
+          },
+          {
+            "name": "created_at",
+            "type": "string",
+            "sample": "2025-10-27T01:34:14.83+00:00"
+          },
+          {
+            "name": "last_login",
+            "type": "string",
+            "sample": "2025-10-27T01:35:14.94+00:00"
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "sample": "active"
+          }
+        ],
+        "schema": "kina"
+      },
+      "bookings": {
+        "exists": true,
+        "columns": [
+          {
+            "name": "id",
+            "type": "string",
+            "sample": "6309ffda-0507-4d5e-80f3-38e990ef4e26"
+          },
+          {
+            "name": "guest_name",
+            "type": "string",
+            "sample": "jerry"
+          },
+          {
+            "name": "guest_email",
+            "type": "string",
+            "sample": "jerry@gmail.com"
+          },
+          {
+            "name": "guest_phone",
+            "type": "string",
+            "sample": "09321654987"
+          },
+          {
+            "name": "room_type",
+            "type": "string",
+            "sample": "deluxe"
+          },
+          {
+            "name": "check_in",
+            "type": "string",
+            "sample": "2025-11-03"
+          },
+          {
+            "name": "check_out",
+            "type": "string",
+            "sample": "2025-11-04"
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "sample": "confirmed"
+          },
+          {
+            "name": "created_by",
+            "type": "string",
+            "sample": "8ee09f16-9f99-4032-88a0-df23e16cdac5"
+          },
+          {
+            "name": "created_at",
+            "type": "string",
+            "sample": "2025-10-30T20:13:11.003+00:00"
+          },
+          {
+            "name": "updated_at",
+            "type": "string",
+            "sample": "2025-10-30T20:16:04.965069+00:00"
+          },
+          {
+            "name": "guest_count",
+            "type": "number",
+            "sample": "1"
+          },
+          {
+            "name": "extra_guest_charge",
+            "type": "number",
+            "sample": "0"
+          },
+          {
+            "name": "adults",
+            "type": "number",
+            "sample": "0"
+          },
+          {
+            "name": "kids",
+            "type": "number",
+            "sample": "0"
+          },
+          {
+            "name": "visit_time",
+            "type": "object",
+            "sample": "NULL"
+          },
+          {
+            "name": "cottage",
+            "type": "object",
+            "sample": "NULL"
+          },
+          {
+            "name": "entrance_fee",
+            "type": "number",
+            "sample": "0"
+          },
+          {
+            "name": "cottage_fee",
+            "type": "number",
+            "sample": "0"
+          },
+          {
+            "name": "start_time",
+            "type": "object",
+            "sample": "NULL"
+          },
+          {
+            "name": "end_time",
+            "type": "object",
+            "sample": "NULL"
+          },
+          {
+            "name": "booking_time",
+            "type": "object",
+            "sample": "NULL"
+          },
+          {
+            "name": "payment_status",
+            "type": "string",
+            "sample": "unpaid"
+          },
+          {
+            "name": "payment_method",
+            "type": "object",
+            "sample": "NULL"
+          },
+          {
+            "name": "payment_transaction_id",
+            "type": "object",
+            "sample": "NULL"
+          },
+          {
+            "name": "payment_gateway",
+            "type": "object",
+            "sample": "NULL"
+          },
+          {
+            "name": "payment_date",
+            "type": "object",
+            "sample": "NULL"
+          },
+          {
+            "name": "payment_amount",
+            "type": "object",
+            "sample": "NULL"
+          }
+        ],
+        "schema": "kina"
+      },
+      "packages": {
+        "exists": true,
+        "columns": [],
+        "schema": "kina",
+        "empty": true
+      },
+      "booking_items": {
+        "exists": true,
+        "columns": [],
+        "schema": "kina",
+        "empty": true
+      },
+      "rooms": {
+        "exists": true,
+        "columns": [
+          {
+            "name": "id",
+            "type": "string",
+            "sample": "e709fb80-4438-4772-a36b-35af047b1ef8"
+          },
+          {
+            "name": "room_number",
+            "type": "string",
+            "sample": "102"
+          },
+          {
+            "name": "room_type_id",
+            "type": "string",
+            "sample": "41a2dc01-c893-40e8-82c0-dd6eb0a3876a"
+          },
+          {
+            "name": "floor",
+            "type": "number",
+            "sample": "1"
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "sample": "available"
+          },
+          {
+            "name": "maintenance_notes",
+            "type": "object",
+            "sample": "NULL"
+          },
+          {
+            "name": "last_cleaned",
+            "type": "object",
+            "sample": "NULL"
+          },
+          {
+            "name": "created_at",
+            "type": "string",
+            "sample": "2025-10-26T04:54:38.729442+00:00"
+          },
+          {
+            "name": "updated_at",
+            "type": "string",
+            "sample": "2025-11-02T11:32:49.150914+00:00"
+          },
+          {
+            "name": "capacity",
+            "type": "object",
+            "sample": "NULL"
+          },
+          {
+            "name": "room_type",
+            "type": "string",
+            "sample": "Standard"
+          },
+          {
+            "name": "price",
+            "type": "object",
+            "sample": "NULL"
+          },
+          {
+            "name": "description",
+            "type": "object",
+            "sample": "NULL"
+          },
+          {
+            "name": "is_active",
+            "type": "boolean",
+            "sample": "true"
+          }
+        ],
+        "schema": "kina"
+      },
+      "reservations_calendar": {
+        "exists": true,
+        "columns": [],
+        "schema": "kina",
+        "empty": true
+      },
+      "admin_settings": {
+        "exists": true,
+        "columns": [],
+        "schema": "kina",
+        "empty": true
+      },
+      "audit_logs": {
+        "exists": true,
+        "columns": [
+          {
+            "name": "id",
+            "type": "string",
+            "sample": "7c3001be-85d1-47e8-bb06-a8c03688cab7"
+          },
+          {
+            "name": "user_id",
+            "type": "object",
+            "sample": "NULL"
+          },
+          {
+            "name": "action",
+            "type": "string",
+            "sample": "booking_payment"
+          },
+          {
+            "name": "table_name",
+            "type": "string",
+            "sample": "bookings"
+          },
+          {
+            "name": "record_id",
+            "type": "string",
+            "sample": "855f972b-6c48-4697-886d-ea5e52b81f5c"
+          },
+          {
+            "name": "old_values",
+            "type": "object",
+            "sample": "NULL"
+          },
+          {
+            "name": "new_values",
+            "type": "object",
+            "sample": "[object Object]"
+          },
+          {
+            "name": "ip_address",
+            "type": "string",
+            "sample": "::1"
+          },
+          {
+            "name": "user_agent",
+            "type": "string",
+            "sample": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWeb"
+          },
+          {
+            "name": "created_at",
+            "type": "string",
+            "sample": "2025-10-31T14:03:08.687+00:00"
+          }
+        ],
+        "schema": "kina"
+      },
+      "email_logs": {
+        "exists": true,
+        "columns": [
+          {
+            "name": "id",
+            "type": "string",
+            "sample": "e09aeac0-ef47-4047-8f0f-e3a7f11deec1"
+          },
+          {
+            "name": "recipient",
+            "type": "string",
+            "sample": "admin@gmail.com"
+          },
+          {
+            "name": "subject",
+            "type": "string",
+            "sample": "Password Reset OTP - Kina Resort"
+          },
+          {
+            "name": "status",
+            "type": "string",
+            "sample": "sent"
+          },
+          {
+            "name": "error_message",
+            "type": "object",
+            "sample": "NULL"
+          },
+          {
+            "name": "sent_at",
+            "type": "string",
+            "sample": "2025-10-27T23:37:20.533+00:00"
+          }
+        ],
+        "schema": "kina"
+      },
+      "password_reset_otps": {
+        "exists": true,
+        "columns": [
+          {
+            "name": "id",
+            "type": "string",
+            "sample": "ac25e0da-5a22-47f3-a918-90b97ba2a404"
+          },
+          {
+            "name": "email",
+            "type": "string",
+            "sample": "admin@gmail.com"
+          },
+          {
+            "name": "otp",
+            "type": "string",
+            "sample": "631575"
+          },
+          {
+            "name": "expires_at",
+            "type": "string",
+            "sample": "2025-10-27T23:52:17.024+00:00"
+          },
+          {
+            "name": "used",
+            "type": "boolean",
+            "sample": "false"
+          },
+          {
+            "name": "created_at",
+            "type": "string",
+            "sample": "2025-10-27T23:40:10.134281+00:00"
+          }
+        ],
+        "schema": "kina"
+      },
+      "room_types": {
+        "exists": true,
+        "columns": [
+          {
+            "name": "id",
+            "type": "string",
+            "sample": "41a2dc01-c893-40e8-82c0-dd6eb0a3876a"
+          },
+          {
+            "name": "name",
+            "type": "string",
+            "sample": "Standard Room"
+          },
+          {
+            "name": "description",
+            "type": "string",
+            "sample": "Comfortable room with basic amenities"
+          },
+          {
+            "name": "base_price",
+            "type": "number",
+            "sample": "120"
+          },
+          {
+            "name": "max_occupancy",
+            "type": "number",
+            "sample": "2"
+          },
+          {
+            "name": "amenities",
+            "type": "object",
+            "sample": "WiFi,TV,Air Conditioning,Mini Bar"
+          },
+          {
+            "name": "images",
+            "type": "object",
+            "sample": "NULL"
+          },
+          {
+            "name": "is_active",
+            "type": "boolean",
+            "sample": "true"
+          },
+          {
+            "name": "created_at",
+            "type": "string",
+            "sample": "2025-10-26T04:53:55.849073+00:00"
+          },
+          {
+            "name": "updated_at",
+            "type": "string",
+            "sample": "2025-10-26T04:53:55.849073+00:00"
+          }
+        ],
+        "schema": "kina"
+      },
+      "payments": {
+        "exists": true,
+        "columns": [],
+        "schema": "kina",
+        "empty": true
+      }
+    }
+  },
+  "unified": {
+    "users": {
+      "schemas": [
+        "public",
+        "kina"
+      ],
+      "columns": [
+        {
+          "name": "id",
+          "type": "string",
+          "sample": "0ff6e132-1337-4b7a-a1c4-797eb117de8b",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "email",
+          "type": "string",
+          "sample": "sample@gmail.com",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "password",
+          "type": "string",
+          "sample": "$2a$10$/KGbSlc3iiPHfFzpEmfGle0NqAR/cirsonM4TMBlBYh",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "full_name",
+          "type": "string",
+          "sample": "nash admin",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "role",
+          "type": "string",
+          "sample": "admin",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "is_active",
+          "type": "boolean",
+          "sample": "true",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "created_at",
+          "type": "string",
+          "sample": "2025-10-27T01:34:14.83+00:00",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "last_login",
+          "type": "string",
+          "sample": "2025-10-27T01:35:14.94+00:00",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "status",
+          "type": "string",
+          "sample": "active",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        }
+      ]
+    },
+    "bookings": {
+      "schemas": [
+        "public",
+        "kina"
+      ],
+      "columns": [
+        {
+          "name": "id",
+          "type": "string",
+          "sample": "6309ffda-0507-4d5e-80f3-38e990ef4e26",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "guest_name",
+          "type": "string",
+          "sample": "jerry",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "guest_email",
+          "type": "string",
+          "sample": "jerry@gmail.com",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "guest_phone",
+          "type": "string",
+          "sample": "09321654987",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "room_type",
+          "type": "string",
+          "sample": "deluxe",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "check_in",
+          "type": "string",
+          "sample": "2025-11-03",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "check_out",
+          "type": "string",
+          "sample": "2025-11-04",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "status",
+          "type": "string",
+          "sample": "confirmed",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "created_by",
+          "type": "string",
+          "sample": "8ee09f16-9f99-4032-88a0-df23e16cdac5",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "created_at",
+          "type": "string",
+          "sample": "2025-10-30T20:13:11.003+00:00",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "updated_at",
+          "type": "string",
+          "sample": "2025-10-30T20:16:04.965069+00:00",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "guest_count",
+          "type": "number",
+          "sample": "1",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "extra_guest_charge",
+          "type": "number",
+          "sample": "0",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "adults",
+          "type": "number",
+          "sample": "0",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "kids",
+          "type": "number",
+          "sample": "0",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "visit_time",
+          "type": "object",
+          "sample": "NULL",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "cottage",
+          "type": "object",
+          "sample": "NULL",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "entrance_fee",
+          "type": "number",
+          "sample": "0",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "cottage_fee",
+          "type": "number",
+          "sample": "0",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "start_time",
+          "type": "object",
+          "sample": "NULL",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "end_time",
+          "type": "object",
+          "sample": "NULL",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "booking_time",
+          "type": "object",
+          "sample": "NULL",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "payment_status",
+          "type": "string",
+          "sample": "unpaid",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "payment_method",
+          "type": "object",
+          "sample": "NULL",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "payment_transaction_id",
+          "type": "object",
+          "sample": "NULL",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "payment_gateway",
+          "type": "object",
+          "sample": "NULL",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "payment_date",
+          "type": "object",
+          "sample": "NULL",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "payment_amount",
+          "type": "object",
+          "sample": "NULL",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        }
+      ]
+    },
+    "packages": {
+      "schemas": [
+        "public",
+        "kina"
+      ],
+      "columns": []
+    },
+    "booking_items": {
+      "schemas": [
+        "public",
+        "kina"
+      ],
+      "columns": []
+    },
+    "rooms": {
+      "schemas": [
+        "public",
+        "kina"
+      ],
+      "columns": [
+        {
+          "name": "id",
+          "type": "string",
+          "sample": "e709fb80-4438-4772-a36b-35af047b1ef8",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "room_number",
+          "type": "string",
+          "sample": "102",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "room_type_id",
+          "type": "string",
+          "sample": "41a2dc01-c893-40e8-82c0-dd6eb0a3876a",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "floor",
+          "type": "number",
+          "sample": "1",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "status",
+          "type": "string",
+          "sample": "available",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "maintenance_notes",
+          "type": "object",
+          "sample": "NULL",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "last_cleaned",
+          "type": "object",
+          "sample": "NULL",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "created_at",
+          "type": "string",
+          "sample": "2025-10-26T04:54:38.729442+00:00",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "updated_at",
+          "type": "string",
+          "sample": "2025-11-02T11:32:49.150914+00:00",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "capacity",
+          "type": "object",
+          "sample": "NULL",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "room_type",
+          "type": "string",
+          "sample": "Standard",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "price",
+          "type": "object",
+          "sample": "NULL",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "description",
+          "type": "object",
+          "sample": "NULL",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "is_active",
+          "type": "boolean",
+          "sample": "true",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        }
+      ]
+    },
+    "reservations_calendar": {
+      "schemas": [
+        "public",
+        "kina"
+      ],
+      "columns": []
+    },
+    "admin_settings": {
+      "schemas": [
+        "public",
+        "kina"
+      ],
+      "columns": []
+    },
+    "audit_logs": {
+      "schemas": [
+        "public",
+        "kina"
+      ],
+      "columns": [
+        {
+          "name": "id",
+          "type": "string",
+          "sample": "7c3001be-85d1-47e8-bb06-a8c03688cab7",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "user_id",
+          "type": "object",
+          "sample": "NULL",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "action",
+          "type": "string",
+          "sample": "booking_payment",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "table_name",
+          "type": "string",
+          "sample": "bookings",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "record_id",
+          "type": "string",
+          "sample": "855f972b-6c48-4697-886d-ea5e52b81f5c",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "old_values",
+          "type": "object",
+          "sample": "NULL",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "new_values",
+          "type": "object",
+          "sample": "[object Object]",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "ip_address",
+          "type": "string",
+          "sample": "::1",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "user_agent",
+          "type": "string",
+          "sample": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWeb",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "created_at",
+          "type": "string",
+          "sample": "2025-10-31T14:03:08.687+00:00",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        }
+      ]
+    },
+    "email_logs": {
+      "schemas": [
+        "public",
+        "kina"
+      ],
+      "columns": [
+        {
+          "name": "id",
+          "type": "string",
+          "sample": "e09aeac0-ef47-4047-8f0f-e3a7f11deec1",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "recipient",
+          "type": "string",
+          "sample": "admin@gmail.com",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "subject",
+          "type": "string",
+          "sample": "Password Reset OTP - Kina Resort",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "status",
+          "type": "string",
+          "sample": "sent",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "error_message",
+          "type": "object",
+          "sample": "NULL",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "sent_at",
+          "type": "string",
+          "sample": "2025-10-27T23:37:20.533+00:00",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        }
+      ]
+    },
+    "password_reset_otps": {
+      "schemas": [
+        "public",
+        "kina"
+      ],
+      "columns": [
+        {
+          "name": "id",
+          "type": "string",
+          "sample": "ac25e0da-5a22-47f3-a918-90b97ba2a404",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "email",
+          "type": "string",
+          "sample": "admin@gmail.com",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "otp",
+          "type": "string",
+          "sample": "631575",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "expires_at",
+          "type": "string",
+          "sample": "2025-10-27T23:52:17.024+00:00",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "used",
+          "type": "boolean",
+          "sample": "false",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "created_at",
+          "type": "string",
+          "sample": "2025-10-27T23:40:10.134281+00:00",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        }
+      ]
+    },
+    "room_types": {
+      "schemas": [
+        "public",
+        "kina"
+      ],
+      "columns": [
+        {
+          "name": "id",
+          "type": "string",
+          "sample": "41a2dc01-c893-40e8-82c0-dd6eb0a3876a",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "name",
+          "type": "string",
+          "sample": "Standard Room",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "description",
+          "type": "string",
+          "sample": "Comfortable room with basic amenities",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "base_price",
+          "type": "number",
+          "sample": "120",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "max_occupancy",
+          "type": "number",
+          "sample": "2",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "amenities",
+          "type": "object",
+          "sample": "WiFi,TV,Air Conditioning,Mini Bar",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "images",
+          "type": "object",
+          "sample": "NULL",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "is_active",
+          "type": "boolean",
+          "sample": "true",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "created_at",
+          "type": "string",
+          "sample": "2025-10-26T04:53:55.849073+00:00",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        },
+        {
+          "name": "updated_at",
+          "type": "string",
+          "sample": "2025-10-26T04:53:55.849073+00:00",
+          "schema": "public",
+          "multipleSchemas": true,
+          "schemas": [
+            "public",
+            "kina"
+          ]
+        }
+      ]
+    },
+    "payments": {
+      "schemas": [
+        "public",
+        "kina"
+      ],
+      "columns": []
+    }
+  },
+  "summary": {
+    "total_tables": 12,
+    "public_tables": 12,
+    "kina_tables": 12
+  }
+}
